@@ -14,7 +14,7 @@
 ## Установка
 
 ```powershell
-git clone https://github.com/<username>/zed-config.git
+git clone https://github.com/deampgen/zed-config.git
 cd zed-config
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
