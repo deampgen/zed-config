@@ -1,0 +1,6 @@
+# Расширения Zed (ставятся через 'zed: extensions')
+tokyo-night
+html
+toml
+git-firefly
+discord-presence
